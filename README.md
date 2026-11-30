@@ -68,7 +68,3 @@ See [`Mentrox/README.md`](Mentrox/README.md) for the full setup guide (`.env` se
 
 Python, Flask, Scapy, gpiozero, MySQL, SMTP, HTML/CSS/JavaScript
 
-## Important
-
-- Never commit your `.env` file, database passwords or email app passwords. Use a `.env.example` with empty values instead.
-- Only scan and block devices on networks you own or are authorised to manage.
